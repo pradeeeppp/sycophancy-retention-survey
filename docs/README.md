@@ -71,7 +71,7 @@ Tests use explicitly **synthetic, in-memory fixtures**, never shipped as real ra
 
 ## Publishing and citation
 
-GitHub Pages deploys the `/docs` directory through `.github/workflows/pages.yml`. The codebook, manifest and app are served as static assets; review data stays in each reviewer's browser. The separate validation workflow checks that `corpus.json`/`corpus.csv` match the frozen membership and runs the statistics/export tests.
+GitHub Pages publishes the `/docs` directory directly from `main`; there is no build step. The codebook, manifest and app are served as static assets; review data stays in each reviewer's browser. The separate validation workflow checks that `corpus.json`/`corpus.csv` match the frozen membership and runs the statistics/export tests.
 
 Use the live app URL for navigation and a **frozen release** for reproducibility:
 
