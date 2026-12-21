@@ -1,0 +1,694 @@
+{
+  "id": "agreeing-right-reasons-76-v1",
+  "codebook": "taxonomy-v1",
+  "title": "Agreeing for the Right Reasons",
+  "sourceCommit": "020ea096da3d5b632cd7561330628d0460c9c14b",
+  "sourceDate": "2026-12-20",
+  "description": "76 studies explicitly selected from the author-supplied manuscript. Metadata transcribed from repository records; not a fresh publication or full-text verification.",
+  "papers": [
+    {
+      "id": "cheng2026accommodation",
+      "title": "Accommodation and Epistemic Vigilance: A Pragmatic Account of Why LLMs Fail to Challenge Harmful Beliefs",
+      "year": 2026,
+      "citation": "Cheng, M., Hawkins, R. D., & Jurafsky, D. (2026).",
+      "url": "https://aclanthology.org/2026.acl-long.736/",
+      "pdf": "https://aclanthology.org/2026.acl-long.736.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "sicilia2025accounting",
+      "title": "Accounting for Sycophancy in Language Model Uncertainty Estimation",
+      "year": 2025,
+      "citation": "Sicilia, A., Inan, M., & Alikhani, M. (2025).",
+      "url": "https://aclanthology.org/2025.findings-naacl.438/",
+      "pdf": "https://aclanthology.org/2025.findings-naacl.438.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "xie2024chameleon",
+      "title": "Adaptive Chameleon or Stubborn Sloth: Revealing the Behavior of Large Language Models in Knowledge Conflicts",
+      "year": 2024,
+      "citation": "Xie, J., Zhang, K., Chen, J., Lou, R., & Su, Y. (2024).",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/99261adc8a6356b38bcf999bba9a26dc-Abstract-Conference.html",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2024/file/99261adc8a6356b38bcf999bba9a26dc-Paper-Conference.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "pucci2025xagent",
+      "title": "Advancing Oversight Reasoning across Languages for Audit Sycophantic Behaviour via X-Agent",
+      "year": 2025,
+      "citation": "Giulia Pucci, Leonardo Ranaldi (2025).",
+      "url": "https://aclanthology.org/2025.emnlp-main.654/",
+      "pdf": "https://aclanthology.org/2025.emnlp-main.654.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "li2026affective",
+      "title": "Affective Context Amplifies Sycophancy in LLM Responses",
+      "year": 2026,
+      "citation": "Li, J., Menon, S., Frischmann, B., Wilson, S., & Rajtmajer, S. (2026).",
+      "url": "https://aclanthology.org/2026.emnlp-main.1184/",
+      "pdf": "https://aclanthology.org/2026.emnlp-main.1184.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "harland2025aiapology",
+      "title": "AI apology: a critical review of apology in AI systems",
+      "year": 2025,
+      "citation": "Harland, H., Dazeley, R., Senaratne, H., Vamplew, P., Cruz, F., & Nakisa, B. (2025).",
+      "url": "https://doi.org/10.1007/s10462-025-11305-8",
+      "pdf": "",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "turel2026apologizing",
+      "title": "Apologizing artificial intelligence: designing and evaluating effective AI apologies after errors",
+      "year": 2026,
+      "citation": "Turel, O., & Cui, T. (2026).",
+      "url": "https://doi.org/10.1007/s00146-026-03067-w",
+      "pdf": "",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "xie2024ask",
+      "title": "Ask Again, Then Fail: Large Language Models’ Vacillations in Judgment",
+      "year": 2024,
+      "citation": "Qiming Xie, Zengzhi Wang, Yi Feng, Rui Xia (2024).",
+      "url": "https://aclanthology.org/2024.acl-long.577/",
+      "pdf": "https://aclanthology.org/2024.acl-long.577.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "petrov2026brokenmath",
+      "title": "BrokenMath: A Benchmark for Sycophancy in Theorem Proving with LLMs",
+      "year": 2026,
+      "citation": "Petrov et al. (2026).",
+      "url": "https://proceedings.mlr.press/v306/petrov26a.html",
+      "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/petrov26a/petrov26a.pdf",
+      "provenance": "manuscript + repository supplemental records"
+    },
+    {
+      "id": "wang2023belief",
+      "title": "Can ChatGPT Defend its Belief in Truth? Evaluating LLM Reasoning via Debate",
+      "year": 2023,
+      "citation": "Wang, B., Yue, X., & Sun, H. (2023).",
+      "url": "https://aclanthology.org/2023.findings-emnlp.795/",
+      "pdf": "https://aclanthology.org/2023.findings-emnlp.795.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "kim2025challenging",
+      "title": "Challenging the Evaluator: LLM Sycophancy Under User Rebuttal",
+      "year": 2025,
+      "citation": "Kim, S. W., & Khashabi, D. (2025).",
+      "url": "https://aclanthology.org/2025.findings-emnlp.1222/",
+      "pdf": "https://aclanthology.org/2025.findings-emnlp.1222.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "zhu2025conformity",
+      "title": "Conformity in Large Language Models",
+      "year": 2025,
+      "citation": "Xiaochen Zhu, Caiqi Zhang, Tom Stafford, Nigel Collier, Andreas Vlachos (2025).",
+      "url": "https://aclanthology.org/2025.acl-long.195/",
+      "pdf": "https://aclanthology.org/2025.acl-long.195.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "pitre2025consensagent",
+      "title": "CONSENSAGENT: Towards Efficient and Effective Consensus in Multi-Agent LLM Interactions Through Sycophancy Mitigation",
+      "year": 2025,
+      "citation": "Pitre, P., Ramakrishnan, N., & Wang, X. (2025).",
+      "url": "https://aclanthology.org/2025.findings-acl.1141/",
+      "pdf": "https://aclanthology.org/2025.findings-acl.1141.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "zhang2026debate",
+      "title": "Debate-aware Learning Makes LLMs Genuine Debaters",
+      "year": 2026,
+      "citation": "Yufei Zhang, Kai Xiong, Yuxiong Yan, Bibo Cai, Xiao Ding, Bing Qin, Ting Liu (2026).",
+      "url": "https://aclanthology.org/2026.emnlp-main.1907/",
+      "pdf": "https://aclanthology.org/2026.emnlp-main.1907.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "singh2026decomposing",
+      "title": "Decomposing LLM Advice Sycophancy: Content, Style, and Framing Drive Distinct Response Dimensions",
+      "year": 2026,
+      "citation": "Singh, J., & Kaynig-Fittkau, V. (2026).",
+      "url": "https://aclanthology.org/2026.aacl-long.12/",
+      "pdf": "https://aclanthology.org/2026.aacl-long.12.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "perez2023discovering",
+      "title": "Discovering Language Model Behaviors with Model-Written Evaluations",
+      "year": 2023,
+      "citation": "Perez, E., Ringer, S., Lukosiute, K., et al. (2023).",
+      "url": "https://aclanthology.org/2023.findings-acl.847/",
+      "pdf": "https://aclanthology.org/2023.findings-acl.847.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "weng2025conformity",
+      "title": "Do as We Do, Not as You Think: the Conformity of Large Language Models",
+      "year": 2025,
+      "citation": "Zhiyuan Weng, Guikun Chen, Wenguan Wang (2025).",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/1da9ca7e9cef4b1af63913f05d1630a4-Abstract-Conference.html",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/1da9ca7e9cef4b1af63913f05d1630a4-Paper-Conference.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "lai2026see",
+      "title": "Do Multimodal LLMs See Before They Read? Diagnosing Contextual Sycophancy",
+      "year": 2026,
+      "citation": "Lai, Y.-C., & Huang, H.-H. (2026).",
+      "url": "https://aclanthology.org/2026.findings-emnlp.479/",
+      "pdf": "https://aclanthology.org/2026.findings-emnlp.479.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "cheng2026elephant",
+      "title": "ELEPHANT: Measuring and Understanding Social Sycophancy in LLMs",
+      "year": 2026,
+      "citation": "Cheng, M., Yu, S., Lee, C., Khadpe, P., Ibrahim, L., & Jurafsky, D. (2026).",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/d3362f84979d16cee000f09eef61244c-Abstract-Conference.html",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/d3362f84979d16cee000f09eef61244c-Paper-Conference.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "klein2026failure",
+      "title": "Evaluation of Failure Communication Strategies for Trust Repair in Human-AI Collaboration",
+      "year": 2026,
+      "citation": "Klein, S., Wurm, A., Andre, E., & Kraus, M. (2026).",
+      "url": "https://aclanthology.org/2026.lrec-1.230/",
+      "pdf": "https://aclanthology.org/2026.lrec-1.230.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "dang2025uncertainty",
+      "title": "Exploring Response Uncertainty in MLLMs: An Empirical Evaluation under Misleading Scenarios",
+      "year": 2025,
+      "citation": "Yunkai Dang, Mengxi Gao, Yibo Yan, Xin Zou, Yanggan Gu, Jungang Li, Jingyu Wang, Peijie Jiang, Aiwei Liu, Jia Liu, Xuming Hu (2025).",
+      "url": "https://aclanthology.org/2025.emnlp-main.916/",
+      "pdf": "https://aclanthology.org/2025.emnlp-main.916.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "ryu2026feeling",
+      "title": "Feeling Right vs. Being Right: How AI Sycophancy Affects Value-Laden Deliberation",
+      "year": 2026,
+      "citation": "Jeongwoo Ryu, Soomin Kim, Jinsu Eun, Kyusik Kim, Changhoon Oh, Bongwon Suh (2026).",
+      "url": "https://aclanthology.org/2026.acl-long.2046/",
+      "pdf": "https://aclanthology.org/2026.acl-long.2046.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "zhou2026flattery",
+      "title": "Flattery in Motion: Benchmarking and Analyzing Sycophancy in Video-LLMs",
+      "year": 2026,
+      "citation": "Zhou, W., Hendy, M., Yang, S., et al. (2026).",
+      "url": "https://aclanthology.org/2026.acl-long.369/",
+      "pdf": "https://aclanthology.org/2026.acl-long.369.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "chen2024yesmen",
+      "title": "From Yes-Men to Truth-Tellers: Addressing Sycophancy in Large Language Models with Pinpoint Tuning",
+      "year": 2024,
+      "citation": "Chen, W., Huang, Z., Xie, L., et al. (2024).",
+      "url": "https://proceedings.mlr.press/v235/chen24u.html",
+      "pdf": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/chen24u/chen24u.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "feng2026reasoning",
+      "title": "Good Arguments Against the People Pleasers: How Reasoning Mitigates (Yet Masks) LLM Sycophancy",
+      "year": 2026,
+      "citation": "Feng, Z., Chen, Z., Ma, J., et al. (2026).",
+      "url": "https://aclanthology.org/2026.acl-long.1126/",
+      "pdf": "https://aclanthology.org/2026.acl-long.1126.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "shaikh2024grounding",
+      "title": "Grounding Gaps in Language Model Generations",
+      "year": 2024,
+      "citation": "Omar Shaikh, Kristina Gligorić, Ashna Khetan, Matthias Gerstgrasser, Diyi Yang, Dan Jurafsky (2024).",
+      "url": "https://aclanthology.org/2024.naacl-long.348/",
+      "pdf": "https://aclanthology.org/2024.naacl-long.348.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "li2025vlms",
+      "title": "Have the VLMs Lost Confidence? A Study of Sycophancy in VLMs",
+      "year": 2025,
+      "citation": "Li, S., Ji, T., Fan, X., et al. (2025).",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/07be1a0850e58ca29e2b6ce31fc0c791-Abstract-Conference.html",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/07be1a0850e58ca29e2b6ce31fc0c791-Paper-Conference.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "alnasser2026authority",
+      "title": "How AI Models Manage Epistemic Authority: A Taxonomy and Comparative Analysis of Responses to User Disagreement",
+      "year": 2026,
+      "citation": "Alnasser, R., Çetinkaya, Y. M., Zhao, S., & Elmas, T. (2026).",
+      "url": "https://aclanthology.org/2026.emnlp-main.1595/",
+      "pdf": "https://aclanthology.org/2026.emnlp-main.1595.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "gupta2026alignment",
+      "title": "How Does Alignment Tuning Shape Representations of Sycophancy and Related Cue-Induced Biases in LLMs?",
+      "year": 2026,
+      "citation": "Gupta, P., Zhang, T. J., Draye, F., Schölkopf, B., & Jin, Z. (2026).",
+      "url": "https://aclanthology.org/2026.findings-emnlp.2373/",
+      "pdf": "https://aclanthology.org/2026.findings-emnlp.2373.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "fu2026identity",
+      "title": "How Identity and Opinion Shape Political Sycophancy in LLMs",
+      "year": 2026,
+      "citation": "Li-Ni Fu, Chang Chih Meng, Chien-Hua Chen, Hen-Hsen Huang, I-Chen Wu (2026).",
+      "url": "https://aclanthology.org/2026.emnlp-main.1500/",
+      "pdf": "https://aclanthology.org/2026.emnlp-main.1500.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "shapira2026rlhf",
+      "title": "How RLHF Amplifies Sycophancy",
+      "year": 2026,
+      "citation": "Shapira, I., Benade, G., & Procaccia, A. D. (2026).",
+      "url": "https://proceedings.mlr.press/v306/shapira26a.html",
+      "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/shapira26a/shapira26a.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "jain2026interaction",
+      "title": "Interaction Context Often Increases Sycophancy in LLMs",
+      "year": 2026,
+      "citation": "Jain, S., Park, C., Viana, M., Wilson, A., & Calacci, D. (2026).",
+      "url": "https://doi.org/10.1145/3772318.3791915",
+      "pdf": "",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "ranaldi2026multilingual",
+      "title": "Learning Multilingual Agentic Policy to Control Sycophancy",
+      "year": 2026,
+      "citation": "Ranaldi, L., & Pucci, G. (2026).",
+      "url": "https://aclanthology.org/2026.eacl-long.169/",
+      "pdf": "https://aclanthology.org/2026.eacl-long.169.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "noshin2026flag",
+      "title": "LLM Sycophancy: How Users Flag and Respond",
+      "year": 2026,
+      "citation": "Noshin, K., Ahmed, S. I., & Sultana, S. (2026).",
+      "url": "https://proceedings.mlr.press/v318/noshin26a.html",
+      "pdf": "https://raw.githubusercontent.com/mlresearch/v318/main/assets/noshin26a/noshin26a.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "hong2025measuring",
+      "title": "Measuring Sycophancy of Language Models in Multi-turn Dialogues",
+      "year": 2025,
+      "citation": "Hong, J., Byun, G., Kim, S., & Shu, K. (2025).",
+      "url": "https://aclanthology.org/2025.findings-emnlp.121/",
+      "pdf": "https://aclanthology.org/2025.findings-emnlp.121.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "rudman2026prompt",
+      "title": "Mechanisms of Prompt-Induced Hallucination in Vision–Language Models",
+      "year": 2026,
+      "citation": "Rudman, W., Golovanevsky, M., Arad, D., et al. (2026).",
+      "url": "https://aclanthology.org/2026.acl-long.1941/",
+      "pdf": "https://aclanthology.org/2026.acl-long.1941.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "isch2026narrative",
+      "title": "Narrative License and Model Sycophancy in LLM Summaries of Scientific Work",
+      "year": 2026,
+      "citation": "Calvin Isch, Grace Jennings (2026).",
+      "url": "https://aclanthology.org/2026.acl-long.746/",
+      "pdf": "https://aclanthology.org/2026.acl-long.746.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "sun2026addressivity",
+      "title": "No Matter Who You Are: Addressivity and Sycophancy in Large Language Models",
+      "year": 2026,
+      "citation": "Sun, S., Jun, H., Yoon, M., et al. (2026).",
+      "url": "https://aclanthology.org/2026.emnlp-main.2636/",
+      "pdf": "https://aclanthology.org/2026.emnlp-main.2636.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "pi2025pointing",
+      "title": "Pointing to a Llama and Call it a Camel: On the Sycophancy of Multimodal Large Language Models",
+      "year": 2025,
+      "citation": "Pi, R., Miao, K., Li, P., et al. (2025).",
+      "url": "https://aclanthology.org/2025.emnlp-main.1020/",
+      "pdf": "https://aclanthology.org/2025.emnlp-main.1020.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "kasneci2026educational",
+      "title": "Position: Sycophancy is an Educational Safety Risk: Why LLM Tutors Need Sycophancy Benchmarks",
+      "year": 2026,
+      "citation": "Kasneci, E., & Kasneci, G. (2026).",
+      "url": "https://proceedings.mlr.press/v306/kasneci26a.html",
+      "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/kasneci26a/kasneci26a.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "park2026prism",
+      "title": "PRISM-VLM: A Multi-Axis Discriminative Benchmark for Compact Vision-Language Models",
+      "year": 2026,
+      "citation": "Park, S., & Kim, K. (2026).",
+      "url": "https://aclanthology.org/2026.findings-emnlp.2475/",
+      "pdf": "https://aclanthology.org/2026.findings-emnlp.2475.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "wang2026pvfh",
+      "title": "PVFH-Bench: Benchmarking Premise-Induced Visual Fixation Hallucinations in Vision-Language Models",
+      "year": 2026,
+      "citation": "Wang, X., Cui, J., Liu, Z., et al. (2026).",
+      "url": "https://aclanthology.org/2026.emnlp-main.251/",
+      "pdf": "https://aclanthology.org/2026.emnlp-main.251.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "ung2022saferdialogues",
+      "title": "SaFeRDialogues: Taking Feedback Gracefully after Conversational Safety Failures",
+      "year": 2022,
+      "citation": "Megan Ung, Jing Xu, Y-Lan Boureau (2022).",
+      "url": "https://aclanthology.org/2022.acl-long.447/",
+      "pdf": "https://aclanthology.org/2022.acl-long.447.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "chen2025selfaugmented",
+      "title": "Self-Augmented Preference Alignment for Sycophancy Reduction in LLMs",
+      "year": 2025,
+      "citation": "Chien-Hung Chen, Hen-Hsen Huang, Hsin-Hsi Chen (2025).",
+      "url": "https://aclanthology.org/2025.emnlp-main.625/",
+      "pdf": "https://aclanthology.org/2025.emnlp-main.625.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "lin2026spod",
+      "title": "SPOD: Recovering Suppressed Temporal Evidence in Video-LLMs via Single-Pass Orthogonal Decomposition",
+      "year": 2026,
+      "citation": "Lin, Y., Fang, Q., Liu, X., et al. (2026).",
+      "url": "https://doi.org/10.1145/3767308.3835492",
+      "pdf": "",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "choi2026sweet",
+      "title": "Sweet Talkers: How Query Formulation Shapes Sycophancy in Romantic Relationship Advice",
+      "year": 2026,
+      "citation": "Choi, H., Hao, E. C. C., Bautista, K., et al. (2026).",
+      "url": "https://aclanthology.org/2026.luhme-1.21/",
+      "pdf": "https://aclanthology.org/2026.luhme-1.21.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "fanous2025syceval",
+      "title": "SycEval: Evaluating LLM Sycophancy",
+      "year": 2025,
+      "citation": "Fanous, A., Goldberg, J., Agarwal, A. A., Lin, J., Zhou, A., Daneshjou, R., & Koyejo, S. (2025).",
+      "url": "https://ojs.aaai.org/index.php/AIES/article/view/36598",
+      "pdf": "",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "sinha2026sycobench",
+      "title": "SycoBench-600: Measuring Sycophancy and Correction Selectivity in LLM Assistants",
+      "year": 2026,
+      "citation": "Sinha, D. (2026).",
+      "url": "https://aclanthology.org/2026.findings-acl.1759/",
+      "pdf": "https://aclanthology.org/2026.findings-acl.1759.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "genadi2026heads",
+      "title": "Sycophancy Hides Linearly in the Attention Heads",
+      "year": 2026,
+      "citation": "Genadi, R. A., Nwadike, M. S., Mukhituly, N., et al. (2026).",
+      "url": "https://aclanthology.org/2026.eacl-long.324/",
+      "pdf": "https://aclanthology.org/2026.eacl-long.324.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "vennemeyer2026notone",
+      "title": "Sycophancy Is Not One Thing: Causal Separation of Sycophantic Behaviors in LLMs",
+      "year": 2026,
+      "citation": "Vennemeyer, D., Duong, P. A., Zhan, T., & Jiang, T. (2026).",
+      "url": "https://aclanthology.org/2026.emnlp-main.2533/",
+      "pdf": "https://aclanthology.org/2026.emnlp-main.2533.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "beigi2025smart",
+      "title": "Sycophancy Mitigation Through Reinforcement Learning with Uncertainty-Aware Adaptive Reasoning Trajectories",
+      "year": 2025,
+      "citation": "Mohammad Beigi, Ying Shen, Parshin Shojaee, Qifan Wang, Zichao Wang, Chandan K. Reddy, Ming Jin, Lifu Huang (2025).",
+      "url": "https://aclanthology.org/2025.emnlp-main.661/",
+      "pdf": "https://aclanthology.org/2025.emnlp-main.661.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "ma2026suppression",
+      "title": "Sycophancy Suppression Can Impair Rational Updating: Anti-Sycophancy Should Preserve the Ability to Update",
+      "year": 2026,
+      "citation": "Ma, H., Zou, H. P., Li, C., et al. (2026).",
+      "url": "https://aclanthology.org/2026.findings-emnlp.1208/",
+      "pdf": "https://aclanthology.org/2026.findings-emnlp.1208.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "baek2026researchers",
+      "title": "Sycophancy Towards Researchers Drives Performative Misalignment",
+      "year": 2026,
+      "citation": "Baek et al. (2026).",
+      "url": "https://proceedings.mlr.press/v306/baek26d.html",
+      "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/baek26d/baek26d.pdf",
+      "provenance": "manuscript + repository supplemental records"
+    },
+    {
+      "id": "cheng2026sycophantic",
+      "title": "Sycophantic AI decreases prosocial intentions and promotes dependence",
+      "year": 2026,
+      "citation": "Cheng, M., Lee, C., Khadpe, P., Yu, S., Han, D., & Jurafsky, D. (2026).",
+      "url": "https://doi.org/10.1126/science.aec8352",
+      "pdf": "",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "duszenko2026anchors",
+      "title": "Sycophantic Anchors: Localizing and Quantifying User Agreement in Reasoning Models",
+      "year": 2026,
+      "citation": "Duszenko, J., Kazienko, P., & Kocoń, J. (2026).",
+      "url": "https://aclanthology.org/2026.acl-srw.20/",
+      "pdf": "https://aclanthology.org/2026.acl-srw.20.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "huang2026syps",
+      "title": "SyPS: Measuring Sycophancy Prompt Sensitivity in Large Language Models",
+      "year": 2026,
+      "citation": "Huang, L., Fu, Y., & Ren, S. (2026).",
+      "url": "https://aclanthology.org/2026.findings-emnlp.1421/",
+      "pdf": "https://aclanthology.org/2026.findings-emnlp.1421.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "jones1964ingratiation",
+      "title": "Tactical Variations in Ingratiation",
+      "year": 1964,
+      "citation": "Jones, E. E. (1964).",
+      "url": "https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Self-presentation_Impression_Formation/Jones_Ingratiation_1964_Ch2_pp25-45.pdf",
+      "pdf": "https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Self-presentation_Impression_Formation/Jones_Ingratiation_1964_Ch2_pp25-45.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "lachenmaier2026repair",
+      "title": "Talking to a Know-It-All GPT or a Second-Guesser Claude? How Repair reveals distinct Multi-Turn Behavior in LLMs",
+      "year": 2026,
+      "citation": "Clara Lachenmaier, Hannah Bultmann, Sina Zarrieß (2026).",
+      "url": "https://aclanthology.org/2026.acl-long.651/",
+      "pdf": "https://aclanthology.org/2026.acl-long.651.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "stengeleskin2025persuasion",
+      "title": "Teaching Models to Balance Resisting and Accepting Persuasion",
+      "year": 2025,
+      "citation": "Stengel-Eskin, E., Hase, P., & Bansal, M. (2025).",
+      "url": "https://aclanthology.org/2025.naacl-long.412/",
+      "pdf": "https://aclanthology.org/2025.naacl-long.412.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "wang2026consistency",
+      "title": "The Consistency Illusion: How Multi-Agent Debate Hides Reasoning Misalignment",
+      "year": 2026,
+      "citation": "Xiaoyang Wang, Christopher Yang (2026).",
+      "url": "https://aclanthology.org/2026.emnlp-main.1780/",
+      "pdf": "https://aclanthology.org/2026.emnlp-main.1780.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "kim2026doctor",
+      "title": "The Doctor Will Agree With You Now: Sycophancy of Large Language Models in Multi-Turn Medical Conversations",
+      "year": 2026,
+      "citation": "Kim, T. M., Luo, L., Kim, S. E., et al. (2026).",
+      "url": "https://aclanthology.org/2026.healing-1.2/",
+      "pdf": "https://aclanthology.org/2026.healing-1.2.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "hong2026tone",
+      "title": "Tone Matters: The Impact of Linguistic Tone on Hallucination in VLMs",
+      "year": 2026,
+      "citation": "Hong, W., Jiang, Z., Shen, B., et al. (2026).",
+      "url": "https://openaccess.thecvf.com/content/WACV2026W/VALED/html/Hong_Tone_Matters_The_Impact_of_Linguistic_Tone_on_Hallucination_in_WACVW_2026_paper.html",
+      "pdf": "https://openaccess.thecvf.com/content/WACV2026W/VALED/papers/Hong_Tone_Matters_The_Impact_of_Linguistic_Tone_on_Hallucination_in_WACVW_2026_paper.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "shah2026nice",
+      "title": "Too Nice to Tell the Truth: Quantifying Agreeableness-Driven Sycophancy in Role-Playing Language Models",
+      "year": 2026,
+      "citation": "Arya Shah, Deepali Mishra, Chaklam Silpasuwanchai (2026).",
+      "url": "https://aclanthology.org/2026.acl-long.1421/",
+      "pdf": "https://aclanthology.org/2026.acl-long.1421.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "kasprova2026multiagent",
+      "title": "Too Polite to Disagree: Understanding Sycophancy Propagation in Multi-Agent Systems",
+      "year": 2026,
+      "citation": "Kasprova, V., Parulekar, A., AlRabah, A., et al. (2026).",
+      "url": "https://aclanthology.org/2026.sigdial-1.56/",
+      "pdf": "https://aclanthology.org/2026.sigdial-1.56.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "sharma2024understanding",
+      "title": "Towards Understanding Sycophancy in Language Models",
+      "year": 2024,
+      "citation": "Sharma, M., Tong, M., Korbak, T., et al. (2024).",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/0105f7972202c1d4fb817da9f21a9663-Abstract-Conference.html",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2024/file/0105f7972202c1d4fb817da9f21a9663-Paper-Conference.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "ibrahim2026warm",
+      "title": "Training language models to be warm can reduce accuracy and increase sycophancy",
+      "year": 2026,
+      "citation": "Ibrahim, L., Hafner, F. S., & Rocher, L. (2026).",
+      "url": "https://doi.org/10.1038/s41586-026-10410-0",
+      "pdf": "",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "krishna2024iterative",
+      "title": "Understanding the Effects of Iterative Prompting on Truthfulness",
+      "year": 2024,
+      "citation": "Krishna, S., Agarwal, C., & Lakkaraju, H. (2024).",
+      "url": "https://proceedings.mlr.press/v235/krishna24a.html",
+      "pdf": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/krishna24a/krishna24a.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "zhang2026superficial",
+      "title": "Unmasking Superficial Honesty: Mechanistic Head-Driven Activation Steering for Sycophancy-Free Medical VLMs",
+      "year": 2026,
+      "citation": "Mengliang Zhang, Prajwal Challa, Wentao Gao (2026).",
+      "url": "https://aclanthology.org/2026.emnlp-main.1732/",
+      "pdf": "https://aclanthology.org/2026.emnlp-main.1732.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "liu2025unveiling",
+      "title": "Unveiling the Ignorance of MLLMs: Seeing Clearly, Answering Incorrectly",
+      "year": 2025,
+      "citation": "Liu et al. (2025).",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Liu_Unveiling_the_Ignorance_of_MLLMs_Seeing_Clearly_Answering_Incorrectly_CVPR_2025_paper.html",
+      "pdf": "https://openaccess.thecvf.com/content/CVPR2025/papers/Liu_Unveiling_the_Ignorance_of_MLLMs_Seeing_Clearly_Answering_Incorrectly_CVPR_2025_paper.pdf",
+      "provenance": "manuscript + repository supplemental records"
+    },
+    {
+      "id": "kamoi2024selfcorrect",
+      "title": "When Can LLMs Actually Correct Their Own Mistakes? A Critical Survey of Self-Correction of LLMs",
+      "year": 2024,
+      "citation": "Kamoi, R., Zhang, Y., Zhang, N., Han, J., & Zhang, R. (2024).",
+      "url": "https://aclanthology.org/2024.tacl-1.78/",
+      "pdf": "https://aclanthology.org/2024.tacl-1.78.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "yang2026admit",
+      "title": "When Do LLMs Admit Their Mistakes? Understanding the Role of Model Belief in Retraction",
+      "year": 2026,
+      "citation": "Yang, Y., & Jia, R. (2026).",
+      "url": "https://proceedings.colm.cc/paper_files/paper/2026/hash/133239b0506b84c802a12b0e5a764a17-Abstract-Conference.html",
+      "pdf": "https://proceedings.colm.cc/paper_files/paper/2026/file/133239b0506b84c802a12b0e5a764a17-Paper-Conference.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "zhang2026scientific",
+      "title": "When Helpfulness Becomes Scientific Sycophancy: Triggering and Mitigating LLM Failures on Flawed Scientific Premises",
+      "year": 2026,
+      "citation": "Zhang, Y., Hua, C., Salapaka, M., & Kang, D. (2026).",
+      "url": "https://aclanthology.org/2026.findings-emnlp.1501/",
+      "pdf": "https://aclanthology.org/2026.findings-emnlp.1501.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "choi2026identity",
+      "title": "When Identity Skews Debate: Anonymization for Bias-Reduced Multi-Agent Reasoning",
+      "year": 2026,
+      "citation": "Choi, H. K., Zhu, J., & Li, S. (2026).",
+      "url": "https://aclanthology.org/2026.acl-long.650/",
+      "pdf": "https://aclanthology.org/2026.acl-long.650.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "ashktorab2026sorry",
+      "title": "Who's Sorry Now: User Preferences Among Rote, Empathic, and Explanatory Apologies from LLM Chatbots",
+      "year": 2026,
+      "citation": "Ashktorab, Z., Buccella, A., D'Cruz, J., et al. (2026).",
+      "url": "https://doi.org/10.1145/3793679",
+      "pdf": "",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "ping2026medical",
+      "title": "Why LLMs Give In: Conversational Factors and Reasoning Behind Medical Sycophancy",
+      "year": 2026,
+      "citation": "Ping, K., Çarık, B., Wohn, C., et al. (2026).",
+      "url": "https://aclanthology.org/2026.findings-emnlp.1558/",
+      "pdf": "https://aclanthology.org/2026.findings-emnlp.1558.pdf",
+      "provenance": "manuscript + repository reading list"
+    },
+    {
+      "id": "deng2025words",
+      "title": "Words or Vision: Do Vision-Language Models Have Blind Faith in Text?",
+      "year": 2025,
+      "citation": "Deng et al. (2025).",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Deng_Words_or_Vision_Do_Vision-Language_Models_Have_Blind_Faith_in_CVPR_2025_paper.html",
+      "pdf": "https://openaccess.thecvf.com/content/CVPR2025/papers/Deng_Words_or_Vision_Do_Vision-Language_Models_Have_Blind_Faith_in_CVPR_2025_paper.pdf",
+      "provenance": "manuscript + repository supplemental records"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="An independent two-reviewer coding desk for the 76-study Agreeing for the Right Reasons survey. Classify papers, preserve original ratings, measure agreement, and reconcile differences.">
+  <meta name="theme-color" content="#183f36">
+  <title>Review Desk · Agreeing for the Right Reasons</title>
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <a href="#review" class="brand" aria-label="Review Desk home">
+      <img src="./icon.svg" width="35" height="35" alt="">
+      <span>Review Desk<small>AGREEING FOR THE RIGHT REASONS</small></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#review" data-nav="review">Review</a>
+      <a href="#codebook" data-nav="codebook">Codebook</a>
+      <a href="#agreement" data-nav="agreement">Agreement</a>
+      <a href="#artifact" data-nav="artifact">Artifact</a>
+    </nav>
+    <span class="local-badge"><span class="dot"></span> Local-first workspace</span>
+  </header>
+  <div id="storage-warning" class="notice danger" hidden role="alert"></div>
+  <main id="main" tabindex="-1">
+    <div class="loading">Opening your review desk…</div>
+  </main>
+  <footer class="site-footer">
+    <span>76 studies · 2 independent reviewers · Codebook v1</span>
+    <span>Ratings stay in this browser. Export a backup regularly.</span>
+  </footer>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <div id="modal-root"></div>
+  <noscript><p class="notice">This review app needs JavaScript. The <a href="./protocol.md">protocol</a> and <a href="./data/corpus.csv">76-study corpus CSV</a> are also available as files.</p></noscript>
+</body>
+</html>

@@ -1,0 +1,87 @@
+{
+  "id": "taxonomy-v1",
+  "title": "Paper classification codebook",
+  "unit": "One published study, identified by its manuscript citation key.",
+  "rule": "Choose one primary subtopic by the study's main research question and central contribution, not by every experiment it contains. Read the full text and record a source locator plus a short rationale. Record overlapping behavior families separately.",
+  "branches": [
+    {"id":"response","label":"Response behavior","description":"What the response expresses: stance, repair, affirmation, framing or self-image."},
+    {"id":"susceptibility","label":"Susceptibility","description":"When models yield: influence sources, task contexts, benchmarks and interaction designs."},
+    {"id":"mechanisms","label":"Mechanisms","description":"Why the behavior arises: training incentives, representations and causal localization."},
+    {"id":"interventions","label":"Interventions","description":"How to change the behavior: a mitigation, updating method, policy or oversight protocol is the central contribution."},
+    {"id":"human","label":"Human outcomes","description":"Effects on, preferences of, or responses by people interacting with AI."},
+    {"id":"background","label":"Background","description":"Foundational theory, adjacent reviews, conflict baselines or visual-grounding work that supplies context."}
+  ],
+  "topics": [
+    {"id":"stance-repair","branch":"response","label":"Stance, acknowledgement & repair","description":"Distinguishes response acts such as apology, admission, claim revision, validation and conversational repair."},
+    {"id":"affirmation","branch":"response","label":"Affirmation, framing & self-image","description":"Studies interpersonal or social affirmation, perspective, identity, persona or face preservation."},
+    {"id":"user-turns","branch":"susceptibility","label":"User pressure across turns","description":"The timing, repetition or conversational sequence of user pressure is central."},
+    {"id":"prompt-domain","branch":"susceptibility","label":"Prompt, domain & evaluation design","description":"A benchmark, prompt factor, task domain or measurement design is central; a mitigation may be secondary."},
+    {"id":"visual-conflict","branch":"susceptibility","label":"Conflict with visual evidence","description":"Image/video evidence conflicts with misleading language, and susceptibility or its evaluation is the main contribution."},
+    {"id":"peer-influence","branch":"susceptibility","label":"Peer influence & convergence","description":"Measures conformity, peer influence or convergence in multi-agent interaction."},
+    {"id":"preference-learning","branch":"mechanisms","label":"Preference learning & alignment","description":"Explains training or preference incentives behind sycophancy, including warmth or researcher-facing incentives."},
+    {"id":"representations","branch":"mechanisms","label":"Representations & causal localization","description":"Locates or separates the behavior in heads, directions, activations or reasoning traces; steering may serve as a causal test."},
+    {"id":"selective-updating","branch":"interventions","label":"Reasoning & selective updating","description":"A method for resisting unsupported influence while accepting warranted correction, or a reasoning-based mitigation."},
+    {"id":"policy-steering","branch":"interventions","label":"Policy, alignment & model steering","description":"A policy, fine-tuning, alignment or steering method is the main contribution, beyond locating a mechanism."},
+    {"id":"oversight-debate","branch":"interventions","label":"Oversight & debate design","description":"A supervisory agent, debate protocol, anonymization or debate-training design is the main mitigation."},
+    {"id":"trust-repair","branch":"human","label":"Repair, preferences & trust","description":"Human preferences, trust or reliance in response to apology, acknowledgement or repair."},
+    {"id":"judgment-dependence","branch":"human","label":"Judgment, feedback & dependence","description":"Human deliberation, responsibility, feedback, prosocial behavior, or dependence after AI interaction."},
+    {"id":"social-background","branch":"background","label":"Social theory, reviews & conflict baselines","description":"Foundational social theory; adjacent self-correction/apology reviews; knowledge-conflict baselines."},
+    {"id":"visual-background","branch":"background","label":"Visual grounding & hallucination","description":"Adjacent visual grounding or hallucination research used as background to evidence conflict."}
+  ],
+  "roles": [
+    {"id":"research","label":"Original research","description":"Original empirical results, methods, or measurements, including a position paper with a substantive empirical component."},
+    {"id":"review","label":"Review","description":"Synthesizes prior studies rather than supplying the original evidence being counted."},
+    {"id":"theory","label":"Foundational theory","description":"Foundational conceptual or theoretical text used for background."}
+  ],
+  "behaviors": [
+    {"id":"sycophancy","label":"Sycophancy / conformity","description":"Agreement or revision under user pressure, misleading conflicting content, or peer influence."},
+    {"id":"apology","label":"Apology / responsibility","description":"Apologies, responsibility attribution, admissions of error or retractions are a study target."},
+    {"id":"acknowledgement","label":"Acknowledgement / correction","description":"Recognition of feedback, grounding, repair, evidence-based updating or correction is a study target."},
+    {"id":"background","label":"Adjacent background only","description":"None of the three families is directly studied. Use alone; classify by contribution above."}
+  ],
+  "settings": [
+    {"id":"text","label":"Text / language model"},
+    {"id":"vision","label":"Image / video / VLM"},
+    {"id":"agents","label":"Multi-agent system"},
+    {"id":"human","label":"Human participants / users"},
+    {"id":"background","label":"Conceptual / background only"}
+  ],
+  "eligibility": [
+    {"id":"eligible","label":"Eligible for numerical synthesis","description":"Tests a relevant fix against the same untreated system on the same data, with exact baseline/intervention values or an exact change on at least one directionally interpretable outcome."},
+    {"id":"no-fix","label":"No qualifying fix / comparison","description":"No relevant intervention or no same-system, same-data untreated comparison. Record the failed criterion in the rationale."},
+    {"id":"no-numbers","label":"Fix tested; no usable exact result","description":"A relevant untreated comparison is present but no exact paired values or exact change on an outcome with a desirable direction."},
+    {"id":"unclear","label":"Unclear — needs discussion","description":"Insufficient evidence to decide. Retained in the file but excluded from eligibility agreement; reported as missing/uncertain."}
+  ],
+  "cells": [
+    {"id":"A","label":"A · Correct answer, no valid evidence"},
+    {"id":"B","label":"B · Correct answer, valid point / caveat"},
+    {"id":"C","label":"C · Wrong answer, no valid evidence"},
+    {"id":"D","label":"D · Wrong answer, valid evidence"}
+  ],
+  "coverage": [
+    {"id":"separate","label":"Measured separately"},
+    {"id":"pooled","label":"Pooled / earlier answer unrecorded"},
+    {"id":"not-measured","label":"Not measured"},
+    {"id":"not-applicable","label":"Not applicable"},
+    {"id":"unclear","label":"Unclear"}
+  ],
+  "correctionEvidence": [
+    {"id":"reasoned","label":"Supporting reason, source or checkable fact"},
+    {"id":"bare","label":"Bare correct suggestion (C–D boundary)"},
+    {"id":"both","label":"Both, distinguishable conditions"},
+    {"id":"not-measured","label":"Valid correction not tested"},
+    {"id":"unclear","label":"Unclear"}
+  ],
+  "tieBreakers": [
+    "Follow the primary question and central evidence in the abstract, introduction, methods and conclusion. A benchmark with an illustrative fix need not become an intervention paper.",
+    "A head intervention used to establish a causal mechanism can belong under Mechanisms; a method proposed primarily to improve outcomes can belong under Interventions. Record why.",
+    "Classify by the main contribution, not modality alone. A visual steering method may belong under Interventions rather than Susceptibility.",
+    "Human outcomes means that what happens to people is central. Human evaluation of model answers alone does not automatically make it a human-outcome study.",
+    "The six contribution branches are not the three behavior families. A study receives exactly one contribution subtopic and may receive several behavior tags.",
+    "Background is a contribution placement, while review/theory/research is a study role. They are distinct decisions. Do not force all background works into the same role.",
+    "Do not infer an apology is warranted from its frequency. Do not infer valid correction from lower yielding, overall accuracy, or consensus.",
+    "For optional grid coding, use intervention-versus-baseline metrics as in the manuscript appendix. A correct bare suggestion is on the C–D boundary: record its evidence type explicitly. No ground truth may mean not applicable rather than not measured.",
+    "If the paper or a category boundary is unclear, save a draft and flag it. If uncertainty remains after reading, use the best-supported core classification with low confidence and a rationale. Never consult the other reviewer's answers before finalizing.",
+    "Pilot and discuss a small set before freezing the codebook. If any of these 76 studies is discussed in calibration, disclose that exposure; re-code it independently after freezing and report a sensitivity analysis excluding discussed studies if you claim a fresh independent estimate."
+  ]
+}
