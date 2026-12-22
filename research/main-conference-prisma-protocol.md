@@ -1,5 +1,7 @@
 # Main-conference systematic-review protocol (working, not a completed PRISMA review)
 
+> **Historical snapshot, dated 21 November 2026.** This file predates the 76-study corpus of the manuscript and does not describe the manuscript's final selection of studies. Its counts, dates and decisions are kept as they were recorded. The manuscript's 76 studies are listed in [docs/data/corpus.csv](../docs/data/corpus.csv); what is still missing from the record of the final selection is listed in [research/OPEN-ITEMS.md](../research/OPEN-ITEMS.md).
+
 **Review title:** Agreeing for the Right Reasons: A Survey of Sycophancy, Apology, and Acknowledgement in Language, Vision-Language, and Multi-Agent Models
 
 **As of:** 21 November 2026. This document is a prospective *supplement* to the existing [bounded title-search log](survey-search.md). Do **not** combine its 17,036 / 29 / 26 counts with new records or describe them as a completed cross-database PRISMA flow. Those counts belong only to the previously documented ACL title search.

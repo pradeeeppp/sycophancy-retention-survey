@@ -1,5 +1,7 @@
 # Publisher-linked evidence map: core candidates, not final PRISMA inclusions
 
+> **Historical snapshot, dated 21 November 2026.** This file predates the 76-study corpus of the manuscript and does not describe the manuscript's final selection of studies. Its counts, dates and decisions are kept as they were recorded. The manuscript's 76 studies are listed in [docs/data/corpus.csv](../docs/data/corpus.csv); what is still missing from the record of the final selection is listed in [research/OPEN-ITEMS.md](../research/OPEN-ITEMS.md).
+
 **Survey:** *Agreeing for the Right Reasons: A Survey of Sycophancy, Apology, and Acknowledgement in Language, Vision-Language, and Multi-Agent Models.*
 
 **Research snapshot:** 2026-11-21. **Status:** publisher-linked **candidate** set; title/abstract relevance assessments and historical catalog metadata. **NOT** an exhaustive database-derived inclusion sample, second-reviewer consensus, full-text critical appraisal, or complete PRISMA flow. This resource is designed for substantive reading and discussion, not to inflate a final paper count.

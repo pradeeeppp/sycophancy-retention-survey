@@ -1,5 +1,7 @@
 # PRISMA-S search provenance and reproducibility (2026-11-21)
 
+> **Historical snapshot, dated 21 November 2026.** This file predates the 76-study corpus of the manuscript and does not describe the manuscript's final selection of studies. Its counts, dates and decisions are kept as they were recorded. The manuscript's 76 studies are listed in [docs/data/corpus.csv](../docs/data/corpus.csv); what is still missing from the record of the final selection is listed in [research/OPEN-ITEMS.md](../research/OPEN-ITEMS.md).
+
 > **Scope warning:** This file documents executed *targeted discovery* searches and one earlier *bounded title-metadata search*. It does **not** transform web search results into a database-wide PRISMA corpus. Search engine results are not a deterministic export, and exact results counts were not retained for the new queries. Hence no combined identification count is reported.
 
 ## Information sources
