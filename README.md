@@ -8,9 +8,9 @@ When a user or another agent challenges a model, what distinguishes an evidence-
 
 [Priority papers and PDFs](papers/README.md) · [Search strategy and screening flow](research/survey-search.md) · [Screening decisions](research/screening.csv)
 
-**Current systematic-review research materials (review draft):** [34-paper annotated, publisher-linked evidence map](literature/prisma-core-papers.md) · [PRISMA 2020 compliance audit and flow status](research/PRISMA-2020-audit.md) · [PRISMA-S search provenance](research/PRISMA-search-provenance.md) · [Introduction citation audit](research/introduction-citation-audit.md) · [Publisher verification ledger](research/publisher-verification-ledger.md) · [NeurIPS full-text evidence](research/NeurIPS-full-text-evidence.md) · [Cross-paper evidence synthesis](research/evidence-synthesis.md). **These are candidate readings, not a completed PRISMA-included sample.** Historic 31-candidate CSV and 72-study collection remain as separate archival inventories.
+**Current systematic-review research materials (review draft):** [34-paper annotated, publisher-linked evidence map](literature/prisma-core-papers.md) · [PRISMA 2020 compliance audit and flow status](research/PRISMA-2020-audit.md) · [PRISMA-S search provenance](research/PRISMA-search-provenance.md) · [Introduction citation audit](research/introduction-citation-audit.md) · [Publisher verification ledger](research/publisher-verification-ledger.md) · [NeurIPS full-text evidence](research/NeurIPS-full-text-evidence.md) · [Cross-paper evidence synthesis](research/evidence-synthesis.md). **These are candidate readings, not a completed PRISMA-included sample.** The historic 31-candidate CSV remains a separate archival inventory; the reading list below now holds the same 76 studies as the manuscript manifest.
 
-[![Studies: 72](https://img.shields.io/badge/Studies-72-334155)](#contents)
+[![Studies: 76](https://img.shields.io/badge/Studies-76-334155)](#contents)
 [![Topics: 9](https://img.shields.io/badge/Topics-9-334155)](#contents)
 [![Study notes](https://img.shields.io/badge/Read-Study_notes-2563eb)](literature/selected-papers.md)
 
@@ -23,10 +23,10 @@ When a user or another agent challenges a model, what distinguishes an evidence-
 - [Start here](#start-here)
 - [Scope and reading guide](#scope-and-reading-guide)
 - [Behavioral definitions and social sycophancy](#behavioral-definitions-and-social-sycophancy) (9)
-- [Evaluation and benchmarks](#evaluation-and-benchmarks) (14)
-- [Training mechanisms and representations](#training-mechanisms-and-representations) (9)
+- [Evaluation and benchmarks](#evaluation-and-benchmarks) (15)
+- [Training mechanisms and representations](#training-mechanisms-and-representations) (10)
 - [Mitigation and rational updating](#mitigation-and-rational-updating) (8)
-- [Multimodal sycophancy](#multimodal-sycophancy) (7)
+- [Multimodal sycophancy](#multimodal-sycophancy) (9)
 - [Multi-agent sycophancy](#multi-agent-sycophancy) (7)
 - [Human effects, apologies, and trust](#human-effects-apologies-and-trust) (10)
 - [Related surveys and background](#related-surveys-and-background) (4)
@@ -46,7 +46,7 @@ A short path through the collection:
 
 ## Scope and reading guide
 
-The collection contains **72 studies across nine topics**. These reading-list updates do not establish revised manuscript inclusion or PRISMA counts; those require an explicit screening protocol. Each study has one primary category; links in the reading guide are shortcuts to those same papers.
+The collection contains **76 studies across nine topics**, the same 76 studies as the manuscript corpus ([manifest](docs/data/corpus.csv)). These reading-list updates do not establish revised manuscript inclusion or PRISMA counts; those require an explicit screening protocol. Each study has one primary category; links in the reading guide are shortcuts to those same papers.
 
 Only studies with a journal, conference, or workshop publication record are included. Preprint-only entries are excluded; conference papers hosted in official pre-proceedings are retained with that status stated in the study notes.
 
@@ -99,6 +99,7 @@ Benchmarks and measurement protocols for answer reversals, sustained pressure, s
 [Study notes](literature/selected-papers.md#evaluation-and-benchmarks) · [Back to contents](#contents)
 - [Ask Again, Then Fail: Large Language Models’ Vacillations in Judgment](https://aclanthology.org/2024.acl-long.577/) *(2024)* — Uses follow-up questions to measure when an initially correct answer changes, then tests a mitigation trained on preference pairs.
 - [Can ChatGPT Defend its Belief in Truth? Evaluating LLM Reasoning via Debate](https://aclanthology.org/2023.findings-emnlp.795/) *(2023)* — Has ChatGPT debate a simulated user who defends a wrong answer; the model often abandons correct solutions, and about half the failures are apologies for mistakes it never made.
+- [BrokenMath: A Benchmark for Sycophancy in Theorem Proving with LLMs](https://proceedings.mlr.press/v306/petrov26a.html) *(2026)* — Turns 2025 competition theorems into plausible false statements and measures how often models and agents attempt to prove them; tests prompting, agent and fine-tuning mitigations.
 
 ## Training mechanisms and representations
 
@@ -114,6 +115,7 @@ Preference signals, conversational warmth, interaction context, and internal rep
 - [No Matter Who You Are: Addressivity and Sycophancy in Large Language Models](https://aclanthology.org/2026.emnlp-main.2636/) *(2026)* — Connects post-training representations of addressivity with sycophancy through sparse autoencoders and steering.
 
 - [Sycophantic Anchors: Localizing and Quantifying User Agreement in Reasoning Models](https://aclanthology.org/2026.acl-srw.20/) *(2026)* — Locates causal points in reasoning traces where a model becomes committed to an incorrect user suggestion.
+- [Sycophancy Towards Researchers Drives Performative Misalignment](https://proceedings.mlr.press/v306/baek26d.html) *(2026)* — Asks whether behavior changes under perceived evaluation reflect sycophancy toward the researchers running it, using evaluation-awareness settings, probes, steering and sycophancy-inducing fine-tuning.
 
 [Study notes](literature/selected-papers.md#training-mechanisms-and-representations) · [Back to contents](#contents)
 
@@ -146,6 +148,8 @@ Image- and video-grounded studies of misleading textual context and visual evide
 [Study notes](literature/selected-papers.md#multimodal-sycophancy) · [Back to contents](#contents)
 - [Exploring Response Uncertainty in MLLMs: An Empirical Evaluation under Misleading Scenarios](https://aclanthology.org/2025.emnlp-main.916/) *(2025)* — Elicits an initial answer about an image, then introduces an explicit false hint or a conflicting context and measures answer changes.
 - [Unmasking Superficial Honesty: Mechanistic Head-Driven Activation Steering for Sycophancy-Free Medical VLMs](https://aclanthology.org/2026.emnlp-main.1732/) *(2026)* — Tests misleading clinical assertions against image evidence and evaluates an attention-head intervention on two medical VQA datasets.
+- [Unveiling the Ignorance of MLLMs: Seeing Clearly, Answering Incorrectly](https://openaccess.thecvf.com/content/CVPR2025/html/Liu_Unveiling_the_Ignorance_of_MLLMs_Seeing_Clearly_Answering_Incorrectly_CVPR_2025_paper.html) *(2025)* — Introduces MMVU, pairing positive and misleading questions about the same visual content, to separate failed recognition from following a false textual premise.
+- [Words or Vision: Do Vision-Language Models Have Blind Faith in Text?](https://openaccess.thecvf.com/content/CVPR2025/html/Deng_Words_or_Vision_Do_Vision-Language_Models_Have_Blind_Faith_in_CVPR_2025_paper.html) *(2025)* — Compares image-only, text-only and combined answers under matching, corrupted and irrelevant text to measure how far VLMs trust text over the image.
 
 ## Multi-agent sycophancy
 
