@@ -7,6 +7,7 @@ on:
       - "scripts/**"
       - "tests/**"
       - "README.md"
+      - "coding/**"
       - ".github/workflows/review-desk.yml"
   pull_request:
     paths:
@@ -14,6 +15,7 @@ on:
       - "scripts/**"
       - "tests/**"
       - "README.md"
+      - "coding/**"
       - ".github/workflows/review-desk.yml"
 permissions:
   contents: read
@@ -34,3 +36,7 @@ jobs:
           git diff --exit-code -- docs/data/corpus.json docs/data/corpus.csv
       - name: Check agreement, imports, and consensus invariants
         run: node --test tests/review-core.test.mjs
+      - name: Check the coding sheet against Table 1
+        run: python scripts/check-coding-sheet.py
+      - name: Test the coding-sheet checker
+        run: python -m unittest discover -s tests -p "test_*.py"

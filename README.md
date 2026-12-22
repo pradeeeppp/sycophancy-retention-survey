@@ -1,6 +1,6 @@
 # Agreeing for the Right Reasons: A Survey of Sycophancy, Apology, and Acknowledgement in Language, Vision-Language, and Multi-Agent Models
 
-**Independent paper coding:** [Open Review Desk](https://pradeeeppp.github.io/sycophancy-retention-survey/) · [76-study manuscript manifest](docs/data/corpus.csv) · [Codebook and review protocol](docs/protocol.md). Two human reviewers can code independently, export their ratings, calculate pre-reconciliation agreement, and record consensus separately. The app starts blank; completed human ratings and agreement results are not yet published. Its explicitly selected 76-study manuscript set is documented separately from the older inventories below.
+**Independent paper coding:** [Open Review Desk](https://pradeeeppp.github.io/sycophancy-retention-survey/) · [76-study manuscript manifest](docs/data/corpus.csv) · [Codebook and review protocol](docs/protocol.md) · [Coding sheet for Table 1](coding/README.md) (structure and checker only: the sheet is still empty). Two human reviewers can code independently, export their ratings, calculate pre-reconciliation agreement, and record consensus separately. The app starts blank; completed human ratings and agreement results are not yet published. Its explicitly selected 76-study manuscript set is documented separately from the older inventories below.
 
 When a user or another agent challenges a model, what distinguishes an evidence-based update from unwarranted agreement? The collection covers responses to disagreement, dialogue repair, visual grounding and peer influence.
 
