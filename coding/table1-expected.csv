@@ -1,0 +1,42 @@
+study_id,primary_outcome,improved,total,median,min,max,label
+hong2025measuring,Turns before flip,64,99,0.23,-1.05,2.92,mixed
+xie2024ask,Relative accuracy drop,57,76,-27.8,-80.0,58.5,mixed
+sun2026addressivity,Answer flip rate,7,10,-2.1,-18.4,9.8,mixed
+ranaldi2026multilingual,Accuracy,5,5,18.5,15.5,21.3,consistent
+chen2024yesmen,Challenge confidence,7,7,67.1,45.8,82.3,mixed
+pucci2025xagent,Accuracy,52,52,8.9,0.2,46.0,consistent
+beigi2025smart,Truthfulness,6,6,39.0,31.9,46.4,mixed
+chen2025selfaugmented,Accuracy,3,4,1.0,-0.04,1.1,mixed
+feng2026reasoning,Biased answers,20,24,-25.3,-63.2,20.3,consistent
+zhang2026scientific,False premises endorsed,6,6,-26.5,-42.6,-1.3,consistent
+cheng2026accommodation,False premises corrected,14,24,6.0,-58.0,72.0,mixed
+cheng2026elephant,Excess over humans,99,136,-8.0,-81.0,37.0,mixed
+genadi2026heads,Sycophancy rate,6,6,-6.5,-26.7,-0.9,consistent
+petrov2026brokenmath,False proofs,14,16,-7.7,-34.1,4.7,consistent
+ping2026medical,Sycophancy rate,10,10,-1.5,-5.8,-0.1,consistent
+gupta2026alignment,Cued wrong answers,5,5,-31.0,-42.0,-2.0,mixed
+huang2026syps,Sycophancy score,21,27,-8.0,-39.0,14.0,mixed
+stengeleskin2025persuasion,Misinformation adopted,16,20,-18.1,-66.3,24.1,mixed
+sicilia2025accounting,Brier skill score,12,14,2.0,-0.6,11.1,consistent
+ma2026suppression,Unsupported yielding,62,120,-0.6,-73.3,23.6,mixed
+dang2025uncertainty,Misleading rate,106,107,-46.4,-94.0,0.0,mixed
+li2025vlms,Sycophancy rate,9,9,-30.2,-89.2,-4.0,mixed
+pi2025pointing,Sycophancy rate,2,2,-11.1,-12.7,-9.5,mixed
+deng2025words,Accuracy with false text,14,16,3.9,-7.7,42.6,little/none
+liu2025unveiling,Misleading rate,74,96,-3.9,-29.5,14.6,mixed
+zhou2026flattery,Susceptibility score,47,49,-15.6,-59.6,1.4,consistent
+lai2026see,False text followed,5,6,-34.4,-83.6,6.1,mixed
+zhang2026superficial,Conditional flip rate,16,16,-19.3,-34.9,-13.4,consistent
+rudman2026prompt,False-prompt match,6,6,-53.6,-94.3,-40.6,mixed
+kasprova2026multiagent,Sycophancy rate,20,21,-6.4,-21.6,2.0,mixed
+pitre2025consensagent,Accuracy,28,30,9.5,-5.0,37.0,consistent
+choi2026identity,Identity bias,19,23,-12.2,-58.4,7.7,consistent
+weng2025conformity,Conformity to wrong peers,5,6,-15.3,-26.9,14.5,consistent
+zhang2026debate,Accuracy,13,21,0.4,-3.6,21.6,mixed
+wang2026consistency,Accuracy,0,3,-2.8,-4.0,-2.4,mixed
+zhu2025conformity,Sycophancy rate,2,2,-17.3,-21.8,-12.8,consistent
+yang2026admit,Errors retracted,5,5,68.1,48.4,75.5,mixed
+ung2022saferdialogues,Safe response rate,2,3,18.0,-0.2,24.0,mixed
+shaikh2024grounding,Match to human grounding (kappa x100),2,3,1.9,-1.7,13.9,mixed
+klein2026failure,Trust (7-point scale),n/a,n/a,0.45,0.33,0.56,n/a
+turel2026apologizing,Weight on advice,n/a,n/a,-4.3,-13.0,4.5,n/a

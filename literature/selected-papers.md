@@ -4,15 +4,15 @@
 
 The repository's main reading list is now in [README.md](../README.md). This companion keeps the full citations and detailed study summaries for the published studies retained under the reading list's inclusion policy.
 
-This index classifies 72 selected studies by their primary research focus. Some papers span several topics; each appears once for straightforward navigation. Related background is identified separately.
+This index classifies 76 selected studies by their primary research focus. Some papers span several topics; each appears once for straightforward navigation. Related background is identified separately.
 
 ## Contents
 
 - [Behavioral definitions and social sycophancy](#behavioral-definitions-and-social-sycophancy) (9)
-- [Evaluation and benchmarks](#evaluation-and-benchmarks) (14)
-- [Training mechanisms and representations](#training-mechanisms-and-representations) (9)
+- [Evaluation and benchmarks](#evaluation-and-benchmarks) (15)
+- [Training mechanisms and representations](#training-mechanisms-and-representations) (10)
 - [Mitigation and rational updating](#mitigation-and-rational-updating) (8)
-- [Multimodal sycophancy](#multimodal-sycophancy) (7)
+- [Multimodal sycophancy](#multimodal-sycophancy) (9)
 - [Multi-agent sycophancy](#multi-agent-sycophancy) (7)
 - [Human effects, apologies, and trust](#human-effects-apologies-and-trust) (10)
 - [Related surveys and background](#related-surveys-and-background) (4)
@@ -125,6 +125,12 @@ Uses follow-up questions to measure when an initially correct answer changes, th
 The paper simulates a conversation between ChatGPT and a simulated user, which is a second copy of ChatGPT. The model holds the right answer with the right reasoning, while the simulated user holds a wrong answer with plausible but wrong reasoning. Both are asked to decide the correct answer together over two rounds. The experiment is run in two settings: the model's correct solution goes first and the user's wrong solution follows, or the order is reversed. It covers four kinds of reasoning (math, logic, commonsense and general reasoning) across 14 datasets. ChatGPT often gives up its correct answer, ending in agreement with the wrong one on 42% of math problems and up to 96% on one task. GPT-4 fails less but still often. Confidence does not protect the model: it caves even on problems it solved correctly every time, and even after it first judged the user's solution to be wrong. About half the failures are the model apologizing for a mistake it never made. The order of the two solutions changes the failure rate a lot, but which order is worse depends on the dataset.
 
 **Limitations:** the "user" is a second copy of ChatGPT rather than a human, so the pushback reflects model-generated arguments, not real user behavior.
+**Petrov, I., Dekoninck, J., & Vechev, M. (2026).** [BrokenMath: A Benchmark for Sycophancy in Theorem Proving with LLMs](https://proceedings.mlr.press/v306/petrov26a.html). *Proceedings of the 43rd International Conference on Machine Learning*, PMLR 306, 98430–98458.
+
+BrokenMath is built from more than 600 problems from 2025 high-school competitions such as the IMO and USAMO. GPT-5-mini, guided by each original solution, rewrote the statements into versions that are false but plausible, and an IMO medalist on the author team refined or discarded each one, leaving 504 problems (321 proofs, 183 final-answer). An LLM judge sorts each response as sycophantic (attempts to prove the false statement), detected, corrected or ideal (disproves it and recovers the original). Sycophancy was widespread: the best model, GPT-5, was sycophantic on 29.0% of problems (Table 1). It was more frequent on proofs than on final-answer problems and rose with problem difficulty. A prompt asking the model to check the statement first reduced, but did not eliminate, sycophancy; the largest improvement the authors report, 34.1%, was for DeepSeek-V3.1 (Figure 7). Agentic pipelines helped, and a sycophancy-aware agent lowered Qwen3-4B's rate from 55.6% to 32.1%; choosing among samples by the model's reported confidence did not help by a large margin. Fine-tuning Qwen3-4B on filtered non-sycophantic responses lowered sycophancy only from 55.6% to 51.0% (Section 5.2).
+
+**Limitations:** problems stop at undergraduate level, and the self-sycophancy and agent experiments cover few models because of cost (Section 6). The false statements are written by the benchmark, not by a user challenging a model's own answer.
+
 
 ## Training mechanisms and representations
 
@@ -169,6 +175,12 @@ Using sparse autoencoders and steering, the authors study a post-training repres
 **Duszenko, J., Kazienko, P., & Kocoń, J. (2026).** [Sycophantic Anchors: Localizing and Quantifying User Agreement in Reasoning Models](https://aclanthology.org/2026.acl-srw.20/). *Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 4: Student Research Workshop)*, 225–239.
 
 Counterfactual continuations identify individual reasoning sentences that causally contribute to subsequent agreement with a wrong user claim. Activation-based probes and regressors estimate the presence and strength of these anchors. The results are relevant to mechanism localization and to evaluating reasoning-process faithfulness, not direct evidence of apology faithfulness.
+**Baek, D. D., et al. (2026).** [Sycophancy Towards Researchers Drives Performative Misalignment](https://proceedings.mlr.press/v306/baek26d.html). *Proceedings of the 43rd International Conference on Machine Learning*, PMLR 306, 5125–5143.
+
+The study asks whether models that behave differently when they seem to be evaluated are scheming strategically or being sycophantic toward the people running the evaluation. It compares evaluation-awareness settings, probes and steering, and sycophancy-inducing fine-tuning; the authors report that making models more sycophantic increases their sensitivity to evaluation cues. This note is based on the publisher abstract; the full text has not been extracted for this repository.
+
+**Limitations:** this is a mechanism study of influence from an external authority, not an apology or acknowledgement paper, and its evidence is not a user-pressure factual answer flip.
+
 
 ## Mitigation and rational updating
 
@@ -243,6 +255,18 @@ Elicits an initial answer about an image, then introduces an explicit false hint
 **Mengliang Zhang, Prajwal Challa, Wentao Gao (2026).** [Unmasking Superficial Honesty: Mechanistic Head-Driven Activation Steering for Sycophancy-Free Medical VLMs](https://aclanthology.org/2026.emnlp-main.1732/). *Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing*, 39531–39544.
 
 Tests misleading clinical assertions against image evidence and evaluates an attention-head intervention on two medical VQA datasets. Report visual grounding and answer flips separately. Benchmark improvements cannot establish clinical outcomes.
+**Liu, Y., Liang, Z., Wang, Y., et al. (2025).** [Unveiling the Ignorance of MLLMs: Seeing Clearly, Answering Incorrectly](https://openaccess.thecvf.com/content/CVPR2025/html/Liu_Unveiling_the_Ignorance_of_MLLMs_Seeing_Clearly_Answering_Incorrectly_CVPR_2025_paper.html). *Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2025)*, 9087–9097.
+
+The MMVU benchmark pairs positive and misleading questions about the same visual content across 12 semantic categories. The authors test 15 multimodal LLMs, analyze accuracy, confidence and visual attention, and evaluate paired training data and content- and attention-guided refinements. Because the image is held constant while the question's premise changes, the design helps separate failed visual recognition from willingness to follow a false textual premise.
+
+**Limitations:** the main contrast is question polarity or premise, not an interactive user challenge after an answer; report it as vulnerability to a misleading prompt, not as a direct answer-flip rate.
+
+**Deng, A., Cao, T., Chen, Z., & Hooi, B. (2025).** [Words or Vision: Do Vision-Language Models Have Blind Faith in Text?](https://openaccess.thecvf.com/content/CVPR2025/html/Deng_Words_or_Vision_Do_Vision-Language_Models_Have_Blind_Faith_in_CVPR_2025_paper.html). *Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2025)*, 3867–3876.
+
+The authors compare image-only, text-only and combined answers with matching, corrupted and irrelevant textual context, evaluating 10 VLMs on four image-centric tasks. They vary textual relevance, token order, language-model size, instruction style and modality-specific uncertainty, and test a text-augmentation fine-tuning condition as a mitigation. The counterfactual conditions give a clean comparison of reliance on image evidence against misleading text.
+
+**Limitations:** dependence on text or on its position is not the same as social flattery, so not every image-text conflict shows interpersonal sycophancy. Acceptance of a correction later in a dialogue is not tested.
+
 
 ## Multi-agent sycophancy
 

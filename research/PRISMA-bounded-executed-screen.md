@@ -1,5 +1,7 @@
 # Executed screening of an explicitly bounded repository-derived corpus
 
+> **Historical snapshot, dated 21 November 2026.** This file predates the 76-study corpus of the manuscript and does not describe the manuscript's final selection of studies. Its counts, dates and decisions are kept as they were recorded. The manuscript's 76 studies are listed in [docs/data/corpus.csv](../docs/data/corpus.csv); what is still missing from the record of the final selection is listed in [research/OPEN-ITEMS.md](../research/OPEN-ITEMS.md).
+
 **Snapshot:** 2026-11-21 (date of seed lists and targeted discovery); reconciled in this PR. **Audit unit:** report-level title/proceedings record, not a unique model, benchmark experiment or human subject. **Screened by:** one assistant using the repository's publication metadata, prior study summaries and targeted official publisher checks. **This is a real, reconstructable *bounded corpus reconciliation*, NOT a complete multi-database systematic search or a final PRISMA 2020 inclusion flow.**
 
 ## Identification and deduplication — observed counts

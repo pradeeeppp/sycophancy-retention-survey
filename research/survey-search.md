@@ -1,5 +1,7 @@
 # Search strategy and screening flow
 
+> **Historical snapshot, dated 21 November 2026.** This file predates the 76-study corpus of the manuscript and does not describe the manuscript's final selection of studies. Its counts, dates and decisions are kept as they were recorded. The manuscript's 76 studies are listed in [docs/data/corpus.csv](../docs/data/corpus.csv); what is still missing from the record of the final selection is listed in [research/OPEN-ITEMS.md](../research/OPEN-ITEMS.md).
+
 **21 November 2026.** This update documents a bounded search of main-conference proceedings and one supplementary record. The repository’s 69 papers include material collected under its earlier, broader policy. The counts below apply to this update only.
 
 ## Review question and eligibility

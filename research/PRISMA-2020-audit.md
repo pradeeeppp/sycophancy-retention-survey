@@ -1,5 +1,7 @@
 # PRISMA 2020 compliance audit: evidence-based status and manuscript boundaries
 
+> **Historical snapshot, dated 21 November 2026.** This file predates the 76-study corpus of the manuscript and does not describe the manuscript's final selection of studies. Its counts, dates and decisions are kept as they were recorded. The manuscript's 76 studies are listed in [docs/data/corpus.csv](../docs/data/corpus.csv); what is still missing from the record of the final selection is listed in [research/OPEN-ITEMS.md](../research/OPEN-ITEMS.md).
+
 **Systematic review title:** Agreeing for the Right Reasons: A Survey of Sycophancy, Apology, and Acknowledgement in Language, Vision-Language, and Multi-Agent Models  
 **Date:** 2026-11-21. **Status:** *Incomplete systematic review; fully specified current limitations.* This report is not an assertion that a completed PRISMA study has been conducted. It is more accurate than publishing attractive but fictitious counts.
 

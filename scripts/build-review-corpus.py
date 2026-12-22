@@ -126,7 +126,12 @@ def build():
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     notes = (ROOT / "literature/selected-papers.md").read_text(encoding="utf-8")
     entries = []
+    extra_urls = {entry[1] for entry in EXTRA}
     for title, url, year in re.findall(r"^- \[(.+?)\]\((https?://[^)]+)\) \*\((\d{4})\)\*", readme, re.M):
+        # The README now lists the EXTRA studies too; they are added below from EXTRA,
+        # so skip them here to keep the frozen manifest unchanged.
+        if url in extra_urls:
+            continue
         citation = next((line.split("**")[1] for line in notes.splitlines()
                          if line.startswith("**") and f"]({url})" in line), "")
         entries.append((title, url, int(year), citation))

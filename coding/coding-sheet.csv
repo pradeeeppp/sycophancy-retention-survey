@@ -1,0 +1,1 @@
+result_id,study_id,fix,model,dataset,condition,metric,unit,desired_direction,is_primary_outcome,is_scored,outcome_type,input_form,baseline_value,intervention_value,reported_change,change,improved,source_location,extracted_by,checked_by,notes

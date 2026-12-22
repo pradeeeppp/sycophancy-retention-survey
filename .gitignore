@@ -1,0 +1,5 @@
+# LibreOffice lock files
+.~lock.*#
+
+# Python bytecode
+__pycache__/
