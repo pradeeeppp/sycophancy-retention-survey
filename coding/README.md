@@ -9,11 +9,23 @@ The sheet must not be filled from Table 1, from the [study notes](../literature/
 | File | What it holds |
 |---|---|
 | [`coding-sheet.csv`](coding-sheet.csv) | One row per counted result (and per recorded but uncounted comparison). Empty for now. |
-| [`table1-expected.csv`](table1-expected.csv) | The manuscript's published Table 1 values for the 41 coded studies, which the sheet is checked against. `n/a` means the study is not scored. |
+| [`table1-expected.csv`](table1-expected.csv) | Table 1 for the 41 coded studies, which the sheet is checked against. `label` and `input` follow the reviewers' final codes; the numbers are the manuscript's (v9.7). `n/a` means not scored. |
+| [`../final-codes.csv`](../final-codes.csv) | Each reviewer's codes, the final agreed codes, and the codes the paper had before. |
 | [`../scripts/check-coding-sheet.py`](../scripts/check-coding-sheet.py) | Validates the sheet and recomputes Table 1 from it. |
 | [`../tests/test_check_coding_sheet.py`](../tests/test_check_coding_sheet.py) | Tests for the checker, using synthetic rows written to temporary files only. |
 
 If the original extraction file is supplied, keep it unchanged in `coding/source/` and convert it into `coding-sheet.csv` without altering any value.
+
+## How the final codes update Table 1
+
+| Final code | Table 1 |
+|---|---|
+| Overall | `label`: 80% or more = consistent; 50% to 79% = mixed; under 50% = little/none; can't be scored = `n/a` |
+| Correct-answer test | `input`: no reason given = Bare; reason given = Evid.; both ways = Both; no = not tested |
+| Main outcome | `improved` and `total` become `n/a` where it can't be scored. Otherwise unchanged: a band does not give a count. |
+| Better direction | Not applied where it conflicts with the printed outcome, because the numbers would then belong to a different outcome. |
+
+The conflicts this leaves are listed in [research/OPEN-ITEMS.md](../research/OPEN-ITEMS.md).
 
 ## Columns
 

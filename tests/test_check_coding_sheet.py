@@ -69,7 +69,7 @@ class Workspace:
 
 def expected_row(study_id, improved, total, median, low, high, label):
     return {"study_id": study_id, "primary_outcome": "synthetic rate", "improved": improved,
-            "total": total, "median": median, "min": low, "max": high, "label": label}
+            "total": total, "median": median, "min": low, "max": high, "label": label, "input": "not tested"}
 
 
 # SYNTHETIC study alpha: three primary results, changes -10, -20, +5 -> 2/3 improved, mixed.
@@ -228,6 +228,15 @@ class RepositoryFilesTests(unittest.TestCase):
         _, corpus = checker.read_csv(ROOT / "docs" / "data" / "corpus.csv")
         self.assertEqual(checker.validate_expected(header, rows, {r["id"] for r in corpus}), [])
         self.assertEqual(len(rows), 41)
+
+    def test_label_may_be_na_only_when_numbers_allow_it(self):
+        base = {"study_id": "synthetic_alpha", "primary_outcome": "synthetic rate", "improved": "2", "total": "2",
+                "median": "-1", "min": "-2", "max": "0", "label": "n/a", "input": "Bare"}
+        check = lambda **new: checker.validate_expected(checker.EXPECTED_COLUMNS, [{**base, **new}], {"synthetic_alpha"})
+        self.assertEqual(check(), [])
+        self.assertEqual(len(check(improved="n/a")), 1)
+        self.assertEqual(len(check(improved="n/a", total="n/a", label="mixed")), 1)
+        self.assertEqual(len(check(input="unknown")), 1)
 
     def test_script_on_repository_files_exits_zero(self):
         result = subprocess.run([sys.executable, str(SCRIPT)], capture_output=True, text=True)

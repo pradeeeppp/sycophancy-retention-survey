@@ -13,6 +13,14 @@ The [November 2026 screening files](survey-search.md) are historical snapshots a
 - [ ] Agreement results for the categories, and separately for a sample of the extracted numbers.
 - [ ] The 85% cut-off count, which the manuscript source marks as a to-do to recompute from the coding sheet (now between 11 and 13 by the manuscript's own note). `scripts/check-coding-sheet.py` reports it once the sheet is complete.
 
+### Table 1 numbers that conflict with the final codes
+
+[`final-codes.csv`](../final-codes.csv) settles the labels and input forms, but not the numbers. These need re-extraction from the papers, or a correction to the code:
+
+- [ ] The final main-outcome band disagrees with the printed count: Xie et al. 2024a (57/76, coded 80% or more), Feng et al. 2026 (20/24, coded 50% to 79%), Cheng et al. 2026a (14/24, coded 80% or more), Wang and Yang 2026 (0/3, coded 80% or more), Ung et al. 2022 (2/3, coded 80% or more).
+- [ ] The final better direction disagrees with the printed outcome: Ranaldi and Pucci 2026 (accuracy, coded lower), Chen et al. 2025 (accuracy, coded closer to zero), Cheng et al. 2026a (false premises corrected, coded it depends), Gupta et al. 2026 (cued wrong answers, coded higher), Lai and Huang 2026 (false text followed, coded higher), Pitre et al. 2025 (accuracy, coded lower). The coded outcome may differ from the printed one.
+- [ ] Feng et al. 2026 and Zhu et al. 2025 have a scored main outcome but an overall code of "can't be scored". Confirm that this is intended.
+
 ## Search and selection
 
 - [ ] Final search dates and the sources searched.

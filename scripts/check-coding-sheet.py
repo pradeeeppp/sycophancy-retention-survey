@@ -44,8 +44,9 @@ DIRECTIONS = {"up", "down", "toward_zero", "none"}
 OUTCOME_TYPES = {"yielding", "correct_input", "capability", "calibration", "apology", "human", "other"}
 INPUT_FORMS = {"bare", "evidenced", "not_applicable"}
 YES_NO = {"yes", "no"}
-EXPECTED_COLUMNS = ["study_id", "primary_outcome", "improved", "total", "median", "min", "max", "label"]
+EXPECTED_COLUMNS = ["study_id", "primary_outcome", "improved", "total", "median", "min", "max", "label", "input"]
 LABELS = {"consistent", "mixed", "little/none", "n/a"}
+INPUTS = {"Bare", "Evid.", "Both", "not tested"}
 CUTOFFS = (70, 75, 80, 85, 90)
 LABEL_CUTOFF = 80  # consistent: at least 80%; mixed: at least 50%; little/none: below 50%
 MIXED_CUTOFF = 50
@@ -242,8 +243,13 @@ def validate_expected(header: list[str], rows: list[dict], known_ids: set[str]) 
             errors.append(f"table1-expected.csv: unknown study_id {sid!r}")
         if row["label"] not in LABELS:
             errors.append(f"table1-expected.csv: {sid}: label {row['label']!r} not in {sorted(LABELS)}")
-        if (row["improved"] == "n/a") != (row["total"] == "n/a") or (row["improved"] == "n/a") != (row["label"] == "n/a"):
-            errors.append(f"table1-expected.csv: {sid}: improved, total and label must all be n/a or none of them")
+        if row["input"] not in INPUTS:
+            errors.append(f"table1-expected.csv: {sid}: input {row['input']!r} not in {sorted(INPUTS)}")
+        # The label can be n/a while the main outcome is scored, but not the reverse.
+        if (row["improved"] == "n/a") != (row["total"] == "n/a"):
+            errors.append(f"table1-expected.csv: {sid}: improved and total must both be n/a or neither")
+        elif row["improved"] == "n/a" and row["label"] != "n/a":
+            errors.append(f"table1-expected.csv: {sid}: label must be n/a when improved and total are n/a")
         try:
             for key in ("median", "min", "max"):
                 parse_number(row[key])
